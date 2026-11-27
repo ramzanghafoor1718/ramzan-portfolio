@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Ramzan Ghafoor – Full Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav>
+        <div class="wrap">
+            <a class="logo" href="#home">Ramzan<b>.</b>dev</a>
+            <button class="burger" type="button" id="burger" aria-label="Open menu" aria-expanded="false">Menu</button>
+            <div class="links" id="links">
+                <a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a><a
+                    href="#process">Process</a><a href="#resume">Resume</a><a href="#contact">Contact</a>
+            </div>
+            <a class="btn sm red" href="#contact">Hire me</a>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="wrap">
+            <div>
+                <p class="hello load" style="animation-delay:.05s">Hello, I’m</p>
+                <h1 class="load" style="animation-delay:.15s">Ramzan Ghafoor</h1>
+                <p class="role load" style="animation-delay:.25s">Full Stack Developer</p>
+                <p class="lead load" style="animation-delay:.35s">Turning ideas into powerful digital experiences. I
+                    build modern, responsive and scalable web applications with PHP, Laravel, C#, ASP.NET Core, SQL
+                    Server and Angular, so your business can grow online and run smoother.</p>
+                <div class="cta load" style="animation-delay:.45s">
+                    <a class="btn red" href="#projects">Explore my work</a>
+                    <a class="btn ghost" id="cvTop" href="cv/Ramzan-Ghafoor-CV.pdf" download>Download my CV</a>
+                </div>
+                <div class="avail load" style="animation-delay:.55s"><span class="dot"></span>Available for freelance
+                    projects and opportunities</div>
+            </div>
+            <div class="stage load" style="animation-delay:.3s">
+                <div class="photo" id="photo">
+                    <div><svg viewBox="0 0 100 100" fill="currentColor" aria-hidden="true">
+                            <circle cx="50" cy="36" r="18" />
+                            <path d="M14 98c0-24 16-38 36-38s36 14 36 38z" />
+                        </svg>Your profile photo goes here</div>
+                </div>
+                <div class="chip" aria-hidden="true" style="top:6%;left:-2%">Laravel</div>
+                <div class="chip" aria-hidden="true" style="top:20%;right:-4%">ASP.NET Core</div>
+                <div class="chip" aria-hidden="true" style="bottom:26%;left:-6%">Angular</div>
+                <div class="chip" aria-hidden="true" style="bottom:10%;right:0">SQL Server</div>
+                <div class="chip" aria-hidden="true" style="top:-2%;right:26%">C#</div>
+            </div>
+        </div>
+    </header>
+
+    <section id="about">
+        <div class="wrap about">
+            <div class="rv">
+                <h2>Code that solves real business problems</h2>
+                <p class="lead">I’m a full stack developer who enjoys turning a rough business idea into a working
+                    product people can actually use.</p>
+                <p>My journey started with PHP and MySQL, and has grown into Laravel, C# and ASP.NET Core with SQL
+                    Server, plus Angular on the front end. I like projects where I own the whole path: database, backend
+                    logic, admin tools and the interface customers see.</p>
+                <p><strong>How I work.</strong> I keep code clean and readable, break big problems into small testable
+                    steps, and communicate clearly so you always know where the project stands.</p>
+                <p><strong>Where I’m heading.</strong> I want to keep building scalable, well-structured products for
+                    businesses, and keep growing as an engineer through my software engineering diploma and real client
+                    work.</p>
+                <div class="pills"><span class="pill">Clean code</span><span class="pill">Clear
+                        communication</span><span class="pill">Business-focused</span></div>
+            </div>
+            <div class="facts rv">
+                <div class="fact"><b>18 months</b><span>of professional development experience</span></div>
+                <div class="fact"><b>6 projects</b><span>in this portfolio, each labelled by its real status</span>
+                </div>
+                <div class="fact"><b>2 stacks</b><span>PHP/Laravel and C#/ASP.NET Core, front to back</span></div>
+                <div class="fact"><b>Higher Diploma</b><span>in Software Engineering at Aptech (continuing)</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" style="padding-top:0">
+        <div class="wrap">
+            <h2 class="rv">The tools I build with</h2>
+            <div class="skillgrid" id="skillgrid"></div>
+        </div>
+    </section>
+
+    <section id="services" style="background:var(--surface)">
+        <div class="wrap">
+            <h2 class="rv">Services for businesses that want results</h2>
+            <p class="lead rv">From a single landing page to a full web application.</p>
+            <div class="svcgrid" id="svcgrid"></div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="wrap">
+            <h2 class="rv">Selected projects</h2>
+            <p class="lead rv">Each card shows its real status. Live demo and GitHub buttons appear only once a URL is
+                added.</p>
+            <div class="pgrid" id="pgrid"></div>
+        </div>
+    </section>
+
+    <section id="expertise" style="background:var(--surface)">
+        <div class="wrap">
+            <h2 class="rv">Technical expertise</h2>
+            <div class="xgrid rv">
+                <div class="x">
+                    <h3>Backend</h3>
+                    <p>Laravel, PHP, C#, ASP.NET Core</p>
+                </div>
+                <div class="x">
+                    <h3>Frontend</h3>
+                    <p>Angular, JavaScript, Bootstrap, responsive CSS</p>
+                </div>
+                <div class="x">
+                    <h3>Databases</h3>
+                    <p>SQL Server, MySQL, Entity Framework Core</p>
+                </div>
+                <div class="x">
+                    <h3>Full stack</h3>
+                    <p>Database to interface, one developer, one vision</p>
+                </div>
+                <div class="x">
+                    <h3>APIs</h3>
+                    <p>REST APIs that connect your apps and data</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="process">
+        <div class="wrap">
+            <h2 class="rv">How we’ll work together</h2>
+            <div class="steps rv">
+                <div class="step">
+                    <div class="n">1</div>
+                    <h3>Discover</h3>
+                    <p>I learn your business goals and requirements.</p>
+                </div>
+                <div class="step">
+                    <div class="n">2</div>
+                    <h3>Plan and design</h3>
+                    <p>We shape the architecture, structure and user experience.</p>
+                </div>
+                <div class="step">
+                    <div class="n">3</div>
+                    <h3>Develop</h3>
+                    <p>I build responsive, scalable, maintainable applications.</p>
+                </div>
+                <div class="step">
+                    <div class="n">4</div>
+                    <h3>Deliver and improve</h3>
+                    <p>Testing, optimizing, deploying, then improving over time.</p>
+                </div>
+            </div>
+            <h2 class="rv" style="margin-top:84px">Why work with me?</h2>
+            <div class="why rv">
+                <div class="w">Business-focused<span>Features that serve your goals</span></div>
+                <div class="w">Clean, maintainable code<span>Easy to extend later</span></div>
+                <div class="w">Responsive interfaces<span>Great on phones and desktops</span></div>
+                <div class="w">Practical problem-solving<span>Simple answers first</span></div>
+                <div class="w">Scalable architecture<span>Ready for growth</span></div>
+                <div class="w">Clear communication<span>No surprises</span></div>
+                <div class="w">Commitment to quality<span>Tested before delivery</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="resume" style="background:var(--surface)">
+        <div class="wrap">
+            <h2 class="rv">Resume</h2>
+            <p class="lead rv">Full-stack developer with six months of professional experience building web applications
+                with Laravel and ASP.NET Core.</p>
+            <div class="cv rv">
+                <div class="card">
+                    <h3>Education</h3>
+                    <ul>
+                        <li><strong>Higher Diploma of Software Engineering</strong><br>Aptech Pakistan (continuing)</li>
+                        <li><strong>Intermediate in Science, 2020</strong><br>BISE DG Khan, Grade A</li>
+                    </ul>
+                    <h3 style="margin-top:20px">Details &amp; Interests</h3>
+                    <ul>
+                        <li><strong>Location:</strong> Karachi, Pakistan</li>
+                        <li><strong>Phone:</strong> 0300-8932018</li>
+                        <li><strong>Email:</strong> ramzanghafoor2233@gmail.com</li>
+                        <li><strong>Language:</strong> Urdu</li>
+                        <li><strong>Career Interests:</strong> Full Stack Development, ASP.NET Core, Laravel / PHP, E-Commerce Applications</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Experience</h3>
+                    <ul>
+                        <li><strong>2 years </strong> of professional web development experience across PHP/Laravel
+                            and C#/ASP.NET Core projects.</li>
+                    </ul>
+                    <h3 style="margin-top:20px">Technical skills</h3>
+                    <ul>
+                        <li>C#, ASP.NET Core, PHP, Laravel, REST APIs</li>
+                        <li>Angular, JavaScript, HTML5, CSS3, Bootstrap</li>
+                        <li>SQL Server, MySQL, EF Core, Git and GitHub</li>
+                        <li>C#, ASP.NET Core, ASP.NET Core MVC, PHP, Laravel, REST APIs</li>
+                        <li>Angular, JavaScript, HTML5, CSS3, Bootstrap, Responsive UI</li>
+                        <li>Microsoft SQL Server, MySQL, EF Core, Visual Studio 2022, VS Code, Git &amp; GitHub, XAMPP, npm</li>
+                    </ul>
+                    <h3 style="margin-top:20px">Professional approach</h3>
+                    <ul>
+                        <li>Problem-solving, clean &amp; maintainable code, responsive design, database-driven applications, continuous learning</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="rv" style="margin-top:26px"><a class="btn red" id="cvLink" href="cv/Ramzan-Ghafoor-CV.pdf"
+                    download>Download CV</a></p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="wrap">
+            <div class="contact rv">
+                <div>
+                    <h2>Have a project in mind? Let’s build something amazing together.</h2>
+                    <p>Tell me what you need and I’ll reply with next steps.</p>
+                    <div class="clinks" id="clinks"></div>
+                </div>
+                <form id="form" novalidate>
+                    <input name="name" placeholder="Your name" required aria-label="Your name">
+                    <input name="email" type="email" placeholder="Your email" required aria-label="Your email">
+                    <input name="subject" placeholder="Subject" aria-label="Subject">
+                    <textarea name="message" placeholder="Tell me about your project" required
+                        aria-label="Message"></textarea>
+                    <button class="btn red" type="submit">Send message</button>
+                    <p class="note" id="note" role="status"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer>© <span id="yr"></span> Ramzan Ghafoor. Built with care.</footer>
+
+    <dialog id="dlg">
+        <h3 id="dT"></h3>
+        <p id="dS" style="font-weight:700;color:var(--red)"></p>
+        <p id="dD" style="color:var(--mute)"></p>
+        <div class="tags" id="dG" style="margin-top:0"></div>
+        <div class="pbtns" id="dBtns" style="margin-top:14px"><button class="btn sm" type="button"
+                id="dX">Close</button></div>
+    </dialog>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

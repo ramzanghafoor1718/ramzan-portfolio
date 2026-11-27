@@ -1,0 +1,11 @@
+{
+  "name": "ramzan-portfolio",
+  "version": "1.0.0",
+  "description": "Ramzan Ghafoor Full Stack Developer Portfolio",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "private": true
+}
