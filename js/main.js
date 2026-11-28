@@ -6,7 +6,7 @@ const CONFIG = {
   whatsapp: "923008932018", /* e.g. "923001234567" (country code, no +) */
   phone: "0300-8932018",
   location: "Karachi, Pakistan",
-  github: "", /* e.g. "https://github.com/yourname" */
+  github: "https://github.com/ramzanghafoor1718", /* e.g. "https://github.com/yourname" */
   linkedin: "https://linkedin.com/in/ramzan-ghafoor-b189863b3"
 };
 /* url / github: add real links per project to show Live Demo / GitHub buttons. status: Concept | In development | Completed */
